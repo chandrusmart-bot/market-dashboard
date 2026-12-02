@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:27:16+05:30",
+  "generated_at": "2026-12-02T18:02:29+05:30",
   "trade_date": "2026-12-02",
   "tiles": {
     "fii_net": {
@@ -7,13 +7,13 @@
       "label": "FII / FPI net",
       "section": "flows",
       "unit": "₹ cr",
-      "value": 604.06,
-      "change": -5701.3099999999995,
-      "change_pct": -90.41991191635066,
-      "as_of": "2026-12-01",
+      "value": 1288.4,
+      "change": 684.3400000000001,
+      "change_pct": 113.29007052279579,
+      "as_of": "2026-12-02",
       "source_name": "NSE India (fiidiiTradeReact)",
       "source_url": "https://www.nseindia.com/api/fiidiiTradeReact",
-      "fetched_at": "2026-12-02T17:27:16+05:30",
+      "fetched_at": "2026-12-02T18:02:29+05:30",
       "status": "ok",
       "error": null
     },
@@ -22,13 +22,13 @@
       "label": "DII net",
       "section": "flows",
       "unit": "₹ cr",
-      "value": -119.36,
-      "change": 2186.19,
-      "change_pct": -94.82292728416213,
-      "as_of": "2026-12-01",
+      "value": 2268.03,
+      "change": 2387.3900000000003,
+      "change_pct": -2000.15918230563,
+      "as_of": "2026-12-02",
       "source_name": "NSE India (fiidiiTradeReact)",
       "source_url": "https://www.nseindia.com/api/fiidiiTradeReact",
-      "fetched_at": "2026-12-02T17:27:16+05:30",
+      "fetched_at": "2026-12-02T18:02:29+05:30",
       "status": "ok",
       "error": null
     },
@@ -88,7 +88,7 @@
       "as_of": null,
       "source_name": "—",
       "source_url": "",
-      "fetched_at": "2026-12-02T17:27:16+05:30",
+      "fetched_at": "2026-12-02T18:02:29+05:30",
       "status": "error",
       "error": "EIA_API_KEY is not set"
     },
@@ -103,7 +103,7 @@
       "as_of": "2026-12-01",
       "source_name": "Frankfurter (ECB reference rate)",
       "source_url": "https://frankfurter.dev",
-      "fetched_at": "2026-12-02T17:27:16+05:30",
+      "fetched_at": "2026-12-02T18:02:29+05:30",
       "status": "ok",
       "error": null
     },
@@ -149,7 +149,7 @@
       "as_of": null,
       "source_name": "—",
       "source_url": "",
-      "fetched_at": "2026-12-02T17:27:16+05:30",
+      "fetched_at": "2026-12-02T18:02:29+05:30",
       "status": "error",
       "error": "ALPHAVANTAGE_API_KEY is not set"
     },
@@ -165,7 +165,7 @@
       "as_of": null,
       "source_name": "—",
       "source_url": "",
-      "fetched_at": "2026-12-02T17:27:16+05:30",
+      "fetched_at": "2026-12-02T18:02:29+05:30",
       "status": "error",
       "error": "ALPHAVANTAGE_API_KEY is not set"
     },
@@ -181,7 +181,7 @@
       "as_of": null,
       "source_name": "—",
       "source_url": "",
-      "fetched_at": "2026-12-02T17:27:16+05:30",
+      "fetched_at": "2026-12-02T18:02:29+05:30",
       "status": "error",
       "error": "ALPHAVANTAGE_API_KEY is not set"
     },
@@ -197,7 +197,7 @@
       "as_of": null,
       "source_name": "—",
       "source_url": "",
-      "fetched_at": "2026-12-02T17:27:16+05:30",
+      "fetched_at": "2026-12-02T18:02:29+05:30",
       "status": "error",
       "error": "ALPHAVANTAGE_API_KEY is not set"
     }
